@@ -1,4 +1,4 @@
-## Hi there 👋
+## Computer Science Engineering Undergraduate | Exploring Artificial Intelligence, Cloud Computing & DevOps | Driven by Innovation and Continuous Learning.
 
 <!--
 **walnikarsanika/walnikarsanika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
